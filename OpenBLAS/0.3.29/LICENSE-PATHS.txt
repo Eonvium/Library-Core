@@ -1,0 +1,7 @@
+./LICENSE
+./ctest/LICENSE
+./lapack-netlib/LAPACKE/LICENSE
+./lapack-netlib/LICENSE
+./reference/LICENSE
+./relapack/LICENSE
+./test/LICENSE
