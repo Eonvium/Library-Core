@@ -1,0 +1,12 @@
+DevStd=DEVSTD-LOCAL-20261215-06
+Repository=Eonvium/Library-Core
+Library=PCRE2
+Version=10.45
+Upstream=https://github.com/PCRE2Project/pcre2.git
+ReleaseRef=pcre2-10.45
+ExpectedIdentity=-
+RetrievedUTC=2026-12-15T11:11:15Z
+SourceModifications=none intended
+Admission=NOT_APPROVED
+DeveloperEvaluation=NOT_RUN_OWNER_POLICY
+ResolvedCommit=2dce7761b1831fd3f82a9c2bd5476259d945da4d

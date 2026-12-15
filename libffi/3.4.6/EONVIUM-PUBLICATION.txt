@@ -1,0 +1,8 @@
+Standard=DEVSTD-LOCAL-20261215-08
+Scope=EONVIUM_COMMON
+OwnerApproval=OWNER_APPROVED 2026-12-15
+UpstreamIdentity=3d0ce1e6fcf19f853894862abcbac0ae78a7be60
+OriginalReviewPackageSHA256=56c4c5b51a0a13b3509c6284463b95016f56876fd76d9f730056cb5ac7dc9d70
+OriginalReviewPackage=Library-Core/libffi-3.4.6-source-review.tar.gz
+DeveloperEvaluation=NOT_RUN_OWNER_POLICY
+OwnerEvaluation=NOT_REPORTED

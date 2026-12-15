@@ -1,0 +1,8 @@
+Standard=DEVSTD-LOCAL-20261215-08
+Scope=EONVIUM_COMMON
+OwnerApproval=OWNER_APPROVED 2026-12-15
+UpstreamIdentity=2dce7761b1831fd3f82a9c2bd5476259d945da4d
+OriginalReviewPackageSHA256=bd89bdcf53678836f47f807e544b2394ef3403bf69dcad668de7e82701e3f85e
+OriginalReviewPackage=Library-Core/PCRE2-10.45-source-review.tar.gz
+DeveloperEvaluation=NOT_RUN_OWNER_POLICY
+OwnerEvaluation=NOT_REPORTED
