@@ -1,0 +1,12 @@
+DevStd=DEVSTD-LOCAL-20261215-06
+Repository=Eonvium/Library-Core
+Library=utf8proc
+Version=2.10.0
+Upstream=https://github.com/JuliaStrings/utf8proc.git
+ReleaseRef=v2.10.0
+ExpectedIdentity=-
+RetrievedUTC=2026-12-15T11:11:13Z
+SourceModifications=none intended
+Admission=NOT_APPROVED
+DeveloperEvaluation=NOT_RUN_OWNER_POLICY
+ResolvedCommit=a1b99daa2a3393884220264c927a48ba1251a9c6
