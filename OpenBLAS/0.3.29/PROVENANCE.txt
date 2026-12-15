@@ -1,0 +1,12 @@
+DevStd=DEVSTD-LOCAL-20261215-06
+Repository=Eonvium/Library-Core
+Library=OpenBLAS
+Version=0.3.29
+Upstream=https://github.com/OpenMathLib/OpenBLAS.git
+ReleaseRef=v0.3.29
+ExpectedIdentity=-
+RetrievedUTC=2026-12-15T11:10:58Z
+SourceModifications=none intended
+Admission=NOT_APPROVED
+DeveloperEvaluation=NOT_RUN_OWNER_POLICY
+ResolvedCommit=8795fc7985635de1ecf674b87e2008a15097ffab
