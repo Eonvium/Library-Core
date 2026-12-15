@@ -1,0 +1,12 @@
+DevStd=DEVSTD-LOCAL-20261215-06
+Repository=Eonvium/Library-Core
+Library=Edlib
+Version=1.2.7
+Upstream=https://github.com/Martinsos/edlib.git
+ReleaseRef=v1.2.7
+ExpectedIdentity=-
+RetrievedUTC=2026-12-15T11:11:21Z
+SourceModifications=none intended
+Admission=NOT_APPROVED
+DeveloperEvaluation=NOT_RUN_OWNER_POLICY
+ResolvedCommit=ec2310eda1841ab48c14cd3d866778a4f5eb1491
