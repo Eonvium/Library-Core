@@ -1,0 +1,7 @@
+ca3d9a4c26aacfc7d0e636a2f044577de34c36026157fdf4423a9fcdfd41a6ac  ./ADMISSION-CANDIDATE.tsv
+4eaee32bf11040cf58783837db7b75f63398868b4f135d851bfc4936b70f660f  ./PROVENANCE.txt
+915ba40dacc17c911eb3baca9592cd21f3406ac75f1a56325f3e22cfa85e1d8e  ./STATUS.txt
+a3c2b80201b89e68616f4ad30bc66aee4927c3ce50e33929ca819d5c43538898  ./source/gmp-6.3.0.tar.xz
+313cbdeb4b4a0d6ca68b184d101f76b6dc0bc4f32ddfc8dca5ea3bf0d80dc846  ./source/gmp-6.3.0.tar.xz.contents.txt
+776f26508631c3c7f4613905fcb8ef71db77cb331668ae8b7ba9deb975b403e2  ./source/gmp-6.3.0.tar.xz.effective-url.txt
+9d1f642fa99a6209d27fe18c8bdbbb69cda831df80843c14fbe91fbaf7464673  ./source/gmp-6.3.0.tar.xz.license-paths.txt

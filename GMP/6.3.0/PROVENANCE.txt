@@ -1,0 +1,13 @@
+DevStd=DEVSTD-LOCAL-20261215-06
+Repository=Eonvium/Library-Core
+Library=GMP
+Version=6.3.0
+Upstream=https://gmplib.org/download/gmp/gmp-6.3.0.tar.xz
+ReleaseRef=gmp-6.3.0.tar.xz
+ExpectedIdentity=-
+RetrievedUTC=2026-12-15T11:10:56Z
+SourceModifications=none intended
+Admission=NOT_APPROVED
+DeveloperEvaluation=NOT_RUN_OWNER_POLICY
+ArchiveSHA256=a3c2b80201b89e68616f4ad30bc66aee4927c3ce50e33929ca819d5c43538898
+ArchiveBytesPreserved=yes
