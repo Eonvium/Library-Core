@@ -1,0 +1,5 @@
+./AUTHORS.md
+./COPYING
+./LICENCE.md
+./cmake/COPYING-CMAKE-SCRIPTS
+./deps/sljit/LICENSE
