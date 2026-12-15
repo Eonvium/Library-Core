@@ -1,0 +1,13 @@
+DevStd=DEVSTD-LOCAL-20261215-06
+Repository=Eonvium/Library-Core
+Library=MPFR
+Version=4.2.2
+Upstream=https://www.mpfr.org/mpfr-current/mpfr-4.2.2.tar.xz
+ReleaseRef=mpfr-4.2.2.tar.xz
+ExpectedIdentity=-
+RetrievedUTC=2026-12-15T11:17:49Z
+SourceModifications=none intended
+Admission=NOT_APPROVED
+DeveloperEvaluation=NOT_RUN_OWNER_POLICY
+ArchiveSHA256=b67ba0383ef7e8a8563734e2e889ef5ec3c3b898a01d00fa0a6869ad81c6ce01
+ArchiveBytesPreserved=yes

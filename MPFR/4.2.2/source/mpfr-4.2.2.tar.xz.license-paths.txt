@@ -1,0 +1,7 @@
+mpfr-4.2.2/COPYING.LESSER
+mpfr-4.2.2/doc/README.dev
+mpfr-4.2.2/examples/ReadMe
+mpfr-4.2.2/tools/bench/README
+mpfr-4.2.2/README
+mpfr-4.2.2/AUTHORS
+mpfr-4.2.2/COPYING
