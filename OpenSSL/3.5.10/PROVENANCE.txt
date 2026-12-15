@@ -1,0 +1,12 @@
+DevStd=DEVSTD-LOCAL-20261215-06
+Repository=Eonvium/Library-Core
+Library=OpenSSL
+Version=3.5.10
+Upstream=https://github.com/openssl/openssl.git
+ReleaseRef=openssl-3.5.10
+ExpectedIdentity=-
+RetrievedUTC=2026-12-15T11:11:27Z
+SourceModifications=none intended
+Admission=NOT_APPROVED
+DeveloperEvaluation=NOT_RUN_OWNER_POLICY
+ResolvedCommit=938b2b47eb2a7c2d12fd0f23aa14b560249883ca

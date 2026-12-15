@@ -1,0 +1,8 @@
+./cloudflare-quiche/fuzz/mayhem/packet_recv_client/corpus	../../corpus/packet_recv_client
+./cloudflare-quiche/fuzz/mayhem/packet_recv_server/corpus	../../corpus/packet_recv_server
+./cloudflare-quiche/fuzz/mayhem/qpack_decode/corpus	../../corpus/qpack_decode
+./cloudflare-quiche/quiche/COPYING	../COPYING
+./cloudflare-quiche/quiche/README.md	../README.md
+./cloudflare-quiche/quiche/quiche.svg	../quiche.svg
+./pkcs11-provider/README	README.md
+./pkcs11-provider/tests/README	README.md
