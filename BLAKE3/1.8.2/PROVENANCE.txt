@@ -1,0 +1,12 @@
+DevStd=DEVSTD-LOCAL-20261215-06
+Repository=Eonvium/Library-Core
+Library=BLAKE3
+Version=1.8.2
+Upstream=https://github.com/BLAKE3-team/BLAKE3.git
+ReleaseRef=1.8.2
+ExpectedIdentity=-
+RetrievedUTC=2026-12-15T11:17:17Z
+SourceModifications=none intended
+Admission=NOT_APPROVED
+DeveloperEvaluation=NOT_RUN_OWNER_POLICY
+ResolvedCommit=df610ddc3b93841ffc59a87e3da659a15910eb46
