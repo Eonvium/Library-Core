@@ -1,0 +1,5 @@
+gsl-2.8/AUTHORS
+gsl-2.8/COPYING
+gsl-2.8/README
+gsl-2.8/utils/README
+gsl-2.8/monte/README

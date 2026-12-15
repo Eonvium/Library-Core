@@ -1,0 +1,13 @@
+DevStd=DEVSTD-LOCAL-20261215-06
+Repository=Eonvium/Library-Core
+Library=GSL
+Version=2.8
+Upstream=https://ftp.gnu.org/gnu/gsl/gsl-2.8.tar.gz
+ReleaseRef=gsl-2.8.tar.gz
+ExpectedIdentity=-
+RetrievedUTC=2026-12-15T11:18:43Z
+SourceModifications=none intended
+Admission=NOT_APPROVED
+DeveloperEvaluation=NOT_RUN_OWNER_POLICY
+ArchiveSHA256=6a99eeed15632c6354895b1dd542ed5a855c0f15d9ad1326c6fe2b2c9e423190
+ArchiveBytesPreserved=yes
